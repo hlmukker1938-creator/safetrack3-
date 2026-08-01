@@ -1,0 +1,9 @@
+{
+  "name": "safetrack",
+  "version": "1.0.0",
+  "description": "SafeTrack - map-based device tracker with a code-free admin panel, deployed on Netlify",
+  "private": true,
+  "dependencies": {
+    "@netlify/blobs": "^7.0.0"
+  }
+}

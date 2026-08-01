@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SafeTrack</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark"></span>
+    <span class="brand-name">SafeTrack</span>
+  </div>
+  <nav class="topnav">
+    <span id="device-count" class="device-count">0 devices</span>
+    <a href="admin.html" class="nav-link">Admin</a>
+  </nav>
+</header>
+
+<main class="layout">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>Devices</h2>
+      <button id="refresh-btn" class="icon-btn" title="Refresh">Refresh</button>
+    </div>
+    <ul id="device-list" class="device-list">
+      <li class="device-list-empty">Loading devices…</li>
+    </ul>
+  </aside>
+
+  <section class="map-wrap">
+    <div id="map"></div>
+  </section>
+</main>
+
+<footer class="statusbar">
+  <span id="status-text">Connecting…</span>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
